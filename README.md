@@ -21,16 +21,3 @@
   <a href="https://obsproject.com/"><img src="./icons/obsstudio.svg" width="48" alt="OBS Studio" /></a>
   <a href="https://localsend.org/"><img src="./icons/localsend.svg" width="48" alt="LocalSend" /></a>
 </div>
-
-## Featured Projects
-
-<div align="center">
-  <a href="https://github.com/Aelverin/obsidian-catppuccin-next"><img src="https://raw.githubusercontent.com/Aelverin/obsidian-catppuccin-next/main/assets/logo.png" width="100" alt="Catppuccin Next" /></a>
-  <h3>
-    <a href="https://github.com/Aelverin/obsidian-catppuccin-next">Catppuccin Next for Obsidian</a>
-  </h3>
-  <p>
-    Refined UI colors, improved contrast, and a more compact layout.
-  </p>
-  <a href="https://github.com/Aelverin/obsidian-catppuccin-next"><img src="https://raw.githubusercontent.com/Aelverin/obsidian-catppuccin-next/main/assets/screenshot-hq.png" width="800" alt="Theme preview" /></a>
-</div>
