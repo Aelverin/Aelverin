@@ -21,3 +21,7 @@
   <a href="https://obsproject.com/"><img src="./icons/obsstudio.svg" width="48" alt="OBS Studio" /></a>
   <a href="https://localsend.org/"><img src="./icons/localsend.svg" width="48" alt="LocalSend" /></a>
 </div>
+
+<p align="center">
+  <img src="./assets/catppuccin/footers/gray0_ctp_on_line.svg" alt="Cat sitting on gray line" />
+</p>
